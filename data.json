@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Red T-Shirt",
+    "category": "Clothing",
+    "price": 19.99,
+    "status": "In Stock"
+  },
+  {
+    "id": 2,
+    "name": "Blue Jeans",
+    "category": "Clothing",
+    "price": 49.99,
+    "status": "Out of Stock"
+  },
+  {
+    "id": 3,
+    "name": "Wireless Mouse",
+    "category": "Electronics",
+    "price": 25.0,
+    "status": "In Stock"
+  },
+  {
+    "id": 4,
+    "name": "USB-C Charger",
+    "category": "Electronics",
+    "price": 29.5,
+    "status": "In Stock"
+  }
+]
